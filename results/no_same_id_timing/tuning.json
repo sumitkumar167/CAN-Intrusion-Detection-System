@@ -1,0 +1,152 @@
+{
+  "majority": {
+    "candidates": [
+      {}
+    ],
+    "selected": {},
+    "validation_f1": 0.0
+  },
+  "unseen_id": {
+    "candidates": [
+      {}
+    ],
+    "selected": {},
+    "validation_f1": 0.6698087222647284
+  },
+  "logistic": {
+    "candidates": [
+      {
+        "model__C": 0.1
+      },
+      {
+        "model__C": 10
+      },
+      {
+        "model__C": 0.01
+      }
+    ],
+    "selected": {
+      "model__C": 10
+    },
+    "validation_f1": 0.6709391309050593
+  },
+  "tree": {
+    "candidates": [
+      {
+        "min_samples_leaf": 5,
+        "max_depth": null
+      },
+      {
+        "min_samples_leaf": 1,
+        "max_depth": null
+      },
+      {
+        "min_samples_leaf": 1,
+        "max_depth": 3
+      }
+    ],
+    "selected": {
+      "min_samples_leaf": 1,
+      "max_depth": null
+    },
+    "validation_f1": 0.9992174193251393
+  },
+  "forest": {
+    "candidates": [
+      {
+        "n_estimators": 50,
+        "min_samples_leaf": 5,
+        "max_depth": null
+      },
+      {
+        "n_estimators": 100,
+        "min_samples_leaf": 1,
+        "max_depth": null
+      },
+      {
+        "n_estimators": 50,
+        "min_samples_leaf": 1,
+        "max_depth": 8
+      }
+    ],
+    "selected": {
+      "n_estimators": 50,
+      "min_samples_leaf": 5,
+      "max_depth": null
+    },
+    "validation_f1": 1.0
+  },
+  "boosting": {
+    "candidates": [
+      {
+        "max_iter": 100,
+        "max_depth": 3,
+        "learning_rate": 0.05
+      },
+      {
+        "max_iter": 200,
+        "max_depth": 3,
+        "learning_rate": 0.05
+      },
+      {
+        "max_iter": 100,
+        "max_depth": 6,
+        "learning_rate": 0.1
+      }
+    ],
+    "selected": {
+      "max_iter": 100,
+      "max_depth": 6,
+      "learning_rate": 0.1
+    },
+    "validation_f1": 0.9999079613437644
+  },
+  "svm": {
+    "candidates": [
+      {
+        "model__C": 0.01
+      },
+      {
+        "model__C": 0.1
+      },
+      {
+        "model__C": 1
+      }
+    ],
+    "selected": {
+      "model__C": 0.01
+    },
+    "validation_f1": 0.6393521231818424
+  },
+  "mlp": {
+    "candidates": [
+      {
+        "model__hidden_layer_sizes": [
+          16
+        ],
+        "model__alpha": 0.0001
+      },
+      {
+        "model__hidden_layer_sizes": [
+          32
+        ],
+        "model__alpha": 0.0001
+      },
+      {
+        "model__hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "model__alpha": 0.001
+      }
+    ],
+    "selected": {
+      "model__hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "model__alpha": 0.001
+    },
+    "validation_f1": 0.9992636229749632
+  }
+}

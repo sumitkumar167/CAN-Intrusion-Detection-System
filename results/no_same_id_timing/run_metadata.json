@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "cap_per_recording_per_split": 30000,
+  "trials": 3,
+  "models": [
+    "majority",
+    "unseen_id",
+    "logistic",
+    "tree",
+    "forest",
+    "boosting",
+    "svm",
+    "mlp"
+  ],
+  "python": "3.9.6",
+  "platform": "macOS-27.2-arm64-arm-64bit",
+  "sklearn": "1.6.1",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3"
+}
